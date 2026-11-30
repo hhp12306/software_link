@@ -1,0 +1,9 @@
+# 安装包太大，GitHub 单文件上限 100MB，不要提交
+*.xip
+*.dmg
+*.pkg
+*.zip
+*.iso
+*.exe
+*.app
+.DS_Store
